@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Saleh Alsharideh, applied AI researcher: Arabic document understanding with vision-language models, RL post-training and bimanual robot learning.">
+<title>Saleh Alsharideh portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&family=Noto+Naskh+Arabic:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#141414);
+--ink:light-dark(#1f1f1f,#e6e6e6);
+--soft:light-dark(#5c5c5c,#a9a9a9);
+--link:light-dark(#1772d0,#6eaaf5);
+--hover:light-dark(#f09228,#f5a54a);
+--hl:light-dark(#ffffd0,#2b2a17);
+--line:light-dark(#e6e6e6,#2c2c2c);
+--th:light-dark(#f4f6fa,#1d2026);
+--ac:light-dark(#1772d0,#6eaaf5)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Lato,Verdana,Helvetica,sans-serif;overflow-x:clip}
+main{max-width:880px;margin:0 auto;padding:clamp(24px,5vw,48px) clamp(16px,4vw,28px) 40px}
+a{color:var(--link);text-decoration:none}
+a:hover{color:var(--hover)}
+a:focus-visible{outline:2px solid var(--hover);outline-offset:2px;border-radius:3px}
+h1{font-weight:400;font-size:clamp(32px,5vw,40px);line-height:1.1;margin:0 0 18px;text-align:center}
+h2{font-weight:400;font-size:24px;line-height:1.2;margin:44px 0 6px}
+p{margin:0 0 14px}
+.top{display:grid;grid-template-columns:minmax(0,1fr) 210px;gap:clamp(20px,4vw,40px);align-items:center}
+.links{text-align:center;margin-top:18px}
+.links a{white-space:nowrap}
+.links span{color:var(--soft);margin:0 6px}
+.photo{width:210px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:var(--th);border:1px solid var(--line);color:var(--soft);font-size:14px;text-align:center;padding:24px}
+.photo b{display:block;font-size:44px;font-weight:400;color:var(--ink);line-height:1;margin-bottom:6px}
+@media(max-width:640px){.top{grid-template-columns:minmax(0,1fr)}.photo{width:150px;margin:0 auto;order:-1}}
+.lead{color:var(--soft);margin-bottom:10px}
+.news{list-style:none;margin:0;padding:0}
+.news li{display:grid;grid-template-columns:86px minmax(0,1fr);gap:10px;padding:5px 0}
+.news time{color:var(--soft);font-variant-numeric:tabular-nums}
+.paper{display:grid;grid-template-columns:220px minmax(0,1fr);gap:clamp(14px,3vw,24px);padding:18px 14px;border-radius:6px;align-items:start}
+.paper.hl{background:var(--hl)}
+.thumb{width:100%;height:auto;display:block;border-radius:4px;background:var(--th)}
+.thumb.fig{border:1px solid var(--line)}
+video.thumb,img.thumb{aspect-ratio:auto}
+@media(prefers-reduced-motion:reduce){video.thumb{animation:none}}
+.paper .t{font-weight:700;font-size:17px;line-height:1.35;display:inline-block;margin-bottom:4px}
+.paper .au{margin:0}
+.paper .au b{font-weight:700}
+.paper .ve{font-style:italic;margin:0}
+.paper .ve strong{font-style:normal;color:#c2185b}
+:root:not([data-theme=light]) .paper .ve strong{color:light-dark(#c2185b,#ff7aa8)}
+.paper .lk{margin:2px 0 8px}
+.paper .lk span{color:var(--soft);margin:0 5px}
+.paper .ds{margin:0;font-size:15.5px}
+@media(max-width:600px){.paper{grid-template-columns:minmax(0,1fr)}.thumb{max-width:320px}}
+.bars{display:grid;gap:6px;margin:10px 0 2px;max-width:440px}
+.bar{display:grid;grid-template-columns:150px minmax(0,1fr) 40px;gap:8px;align-items:center;font-size:14px}
+.bar .tr{height:9px;background:var(--line);border-radius:5px;overflow:hidden}
+.bar .f{height:100%;background:var(--soft);border-radius:5px}
+.bar .f.me{background:var(--ac)}
+.bar .v{text-align:right;font-variant-numeric:tabular-nums}
+@media(max-width:420px){.bar{grid-template-columns:110px minmax(0,1fr) 36px}}
+.small{font-size:13.5px;color:var(--soft)}
+.exp{list-style:none;margin:0;padding:0}
+.exp li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:14px;padding:10px 0;border-top:1px solid var(--line)}
+.exp li:first-child{border-top:0}
+.exp .w{color:var(--soft);font-size:15px}
+.sk li{grid-template-columns:200px minmax(0,1fr)}
+@media(max-width:560px){.sk li{grid-template-columns:minmax(0,1fr)}}
+.sk .small span{margin:0 4px}
+.paper:target{outline:2px solid var(--ac);outline-offset:2px}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.exp p{margin:2px 0 0;font-size:15.5px}
+@media(max-width:560px){.exp li{grid-template-columns:minmax(0,1fr);gap:2px}}
+ul.plain{margin:0;padding-left:20px}
+ul.plain li{margin-bottom:6px}
+footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-size:13.5px;color:var(--soft);text-align:center}
+</style>
+</head>
+<body>
+<main>
+
+<div class="top">
+  <div>
+    <h1>Saleh Alsharideh</h1>
+    <p>I'm an applied AI researcher at <a href="https://www.elm.sa/">ELM</a> in Riyadh, where I build <b>Nuha OCR</b>, a family of vision-language models for Arabic document understanding. Nuha OCR is live with 5 government entities.</p>
+    <p>I also work on robot learning. I placed third in the CoRL 2026 RoboEval Bimanual Challenge as a solo entry, built ARIA, a voice-controlled two-arm robot system, at Tuwaiq Academy, and co-authored a paper on reliable Arabic tool calling for agents. Before that I was at Siemens UK and KACST. I studied Mechatronic and Robotic Engineering at the University of Sheffield.</p>
+    <p class="links">
+      <a href="mailto:Saleh.man.4321@gmail.com">Email</a><span>/</span>
+      <a href="https://scholar.google.com/citations?user=cx6_la0AAAAJ&amp;hl=en">Google Scholar</a><span>/</span>
+      <a href="https://github.com/Sa74ll">GitHub</a><span>/</span>
+      <a href="https://huggingface.co/Sa74ll">Hugging Face</a><span>/</span>
+      <a href="https://www.linkedin.com/in/saleh-alsharideh-0610b8300/">LinkedIn</a><span>/</span>
+      <a href="https://sa74ll.github.io/RoboevalChallenge/">Blog</a>
+    </p>
+    <p class="small" style="text-align:center;margin:0">Saleh.man.4321@gmail.com</p>
+  </div>
+  <div class="photo" aria-hidden="true"><div><b>SA</b></div></div>
+</div>
+
+<h2>News</h2>
+<ul class="news">
+  <li><time>Dec 2026</time><span>Finished Nuha OCR 4, which scores 96.2 on MDPBench Arabic.</span></li>
+  <li><time>Dec 2026</time><span>Wrote up my RoboEval solution: <a href="https://sa74ll.github.io/RoboevalChallenge/">Seven controllers and one learned policy</a>.</span></li>
+  <li><time>Nov 2026</time><span>Received 3rd place in the RoboEval Diagnostic Bimanual Challenge at the CoRL 2026 workshop in Austin, Texas.</span></li>
+  <li><time>May 2026</time><span>Joined ELM Applied Research, Computer Vision.</span></li>
+  <li><time>Mar 2026</time><span>Our paper on Arabic structured tool calling is on <a href="https://arxiv.org/abs/2603.16901">arXiv</a>.</span></li>
+</ul>
+
+<h2>Research</h2>
+<p class="lead">I work on making models dependable in the real world: reading Arabic documents accurately enough to run in production, and getting robots to finish manipulation tasks reliably. Highlighted entries are the ones I'd point to first.</p>
+
+<div id="nuha" class="paper hl">
+  <svg class="thumb fig" viewBox="0 0 220 150" role="img" aria-label="Bar chart of MDPBench Arabic scores: base model 30.5, Nuha OCR 2 88.4, best published 91.2, Nuha OCR 3 94.4, Nuha OCR 4 96.2" font-family="Lato,Helvetica,sans-serif"><rect width="220" height="150" fill="#fff"/><text x="8" y="18" font-size="11" font-weight="700" fill="#111">MDPBench Arabic</text><text x="8" y="41" font-size="10" fill="#333">Base model</text><rect x="88" y="32" width="27.5" height="11" fill="#b5bcc8"/><text x="119.5" y="41" font-size="10" fill="#333">30.5</text><text x="8" y="63" font-size="10" fill="#333">Nuha OCR 2</text><rect x="88" y="54" width="79.8" height="11" fill="#b5bcc8"/><text x="171.8" y="63" font-size="10" fill="#333">88.4</text><text x="8" y="85" font-size="10" fill="#333">Best published</text><rect x="88" y="76" width="82.3" height="11" fill="#b5bcc8"/><text x="174.3" y="85" font-size="10" fill="#333">91.2</text><text x="8" y="107" font-size="10" fill="#333">Nuha OCR 3</text><rect x="88" y="98" width="85.2" height="11" fill="#1772d0"/><text x="177.2" y="107" font-size="10" fill="#333">94.4</text><text x="8" y="129" font-size="10" fill="#333">Nuha OCR 4</text><rect x="88" y="120" width="86.9" height="11" fill="#1772d0"/><text x="178.9" y="129" font-size="10" fill="#333">96.2</text><line x1="88" y1="28" x2="88" y2="140" stroke="#888" stroke-width=".8"/></svg>
+  <div>
+    <span class="t">Nuha OCR: Arabic document understanding in production</span>
+    <p class="au"><b>Saleh Alsharideh</b> and the ELM Applied Research team</p>
+    <p class="ve">ELM Company, 2026 · <strong>live with 5 government entities</strong></p>
+    <p class="ds">I built and shipped the system end to end: reading pipeline, model training and the production service (FastAPI, Next.js, vLLM, Docker, GitLab CI) with calibrated per-box confidence. The model is a 12B vision-language model trained with supervised fine-tuning and full-parameter GRPO, using an RL trainer I wrote from scratch. I collected and classified 1.07M Arabic pages and generated 139K synthetic handwritten pages, which raised exact-match on handwritten fields from 65.5% to 87.4% on a held-out test. The first version raised OCR accuracy from 71% to 89.6% in three months on a project that had stalled for 11 months.</p>
+        <p class="small" style="margin-top:8px">Chart: MDPBench Arabic. Nuha OCR 3 is scored with its reading pipeline. Best published entry as of September 2026.</p>
+  </div>
+</div>
+
+<div id="corl" class="paper hl">
+  <video class="thumb" src="corl.mp4" poster="corl_poster.jpg" autoplay loop muted playsinline aria-label="Four of the eight RoboEval tasks running with my controllers: stacking blocks, rotating valves, lifting a tray and picking a book"></video>
+  <div>
+    <a class="t" href="https://sa74ll.github.io/RoboevalChallenge/">Diagnose, then Decide: From Simulator Fine-Tuning to Hybrid RGB-D Controllers for Bimanual RoboEval</a>
+    <p class="au"><b>Saleh Alsharideh</b> (Team LocalModels, independent)</p>
+    <p class="ve">CoRL 2026 RoboEval Diagnostic Bimanual Challenge · <strong>3rd place</strong></p>
+    <p class="lk"><a href="https://sa74ll.github.io/RoboevalChallenge/">blog post</a><span>/</span><a href="https://github.com/Sa74ll/RoboevalChallenge/blob/main/report/report.pdf">technical report</a><span>/</span><a href="https://github.com/Sa74ll/RoboevalChallenge">code</a><span>/</span><a href="https://huggingface.co/Sa74ll/LocalModels-ACT-bimanual">weights</a><span>/</span><a href="https://huggingface.co/spaces/helen9975/roboeval-challenge">leaderboard</a></p>
+    <p class="ds">Learned ACT policies, fine-tuned in simulation with GRPO, stalled at 0.91. I stopped training, watched them fail, and replaced seven of the eight tasks with hybrid RGB-D controllers built from depth-based pose estimation, state machines and proportional control. The official run scored 0.987 with 399 of 400 successful episodes, first on the public leaderboard at the deadline. The organizers' re-run on 1,000 new seeds per task placed it third.</p>
+  </div>
+</div>
+
+<div id="paper" class="paper">
+  <svg class="thumb fig" viewBox="0 0 220 150" role="img" aria-label="Bar chart: parse failures fell from 87 percent before fine-tuning to under 1 percent after" font-family="Lato,Helvetica,sans-serif"><rect width="220" height="150" fill="#fff"/><text x="8" y="18" font-size="11" font-weight="700" fill="#111">Parse failures</text>
+<line x1="30" y1="128" x2="206" y2="128" stroke="#888" stroke-width=".8"/>
+<rect x="52" y="37" width="46" height="91" fill="#b5bcc8"/><text x="75" y="32" text-anchor="middle" font-size="11" fill="#111">87%</text>
+<rect x="134" y="126" width="46" height="2" fill="#1772d0"/><text x="157" y="120" text-anchor="middle" font-size="11" fill="#1772d0" font-weight="700">&lt;1%</text>
+<text x="75" y="142" text-anchor="middle" font-size="10" fill="#333">base model</text><text x="157" y="142" text-anchor="middle" font-size="10" fill="#333">fine-tuned 270M</text></svg>
+  <div>
+    <a class="t" href="https://arxiv.org/abs/2603.16901">From Language to Action in Arabic: Reliable Structured Tool Calling via Data-Centric Fine-Tuning</a>
+    <p class="au">Omer Nacar, Deema Alquffari, <b>Saleh Alsharideh</b>, et al.</p>
+    <p class="ve">arXiv, 2026</p>
+    <p class="lk"><a href="https://arxiv.org/abs/2603.16901">arXiv</a><span>/</span><a href="https://huggingface.co/papers/2603.16901">paper page</a><span>/</span><a href="https://huggingface.co/datasets/TuwaiqAcademy/AISA-ArabicFC">dataset</a></p>
+    <p class="ds">A 270M-parameter Arabic function-calling model built through dataset auditing, schema repair and full-parameter fine-tuning. Parse failures fell from 87% to under 1%, and function-name accuracy rose more than eightfold. I led data preparation and the full fine-tuning.</p>
+  </div>
+</div>
+
+<div id="aria" class="paper">
+  <svg class="thumb fig" viewBox="0 0 220 150" role="img" aria-label="ARIA system diagram: a voice command goes to a ReAct LLM planner, which calls SmolVLM to check the scene and SmolVLA to drive two SO-101 arms, with feedback for recovery" font-family="Lato,Helvetica,sans-serif"><defs><marker id="ah" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6z" fill="#666"/></marker></defs><rect width="220" height="150" fill="#fff"/>
+<rect x="8" y="10" width="58" height="30" rx="3" fill="#fff" stroke="#888"/><text x="37.0" y="23" text-anchor="middle" font-size="9.5" font-weight="700" fill="#111">Voice</text><text x="37.0" y="34" text-anchor="middle" font-size="8.5" fill="#555">command</text><rect x="82" y="10" width="130" height="30" rx="3" fill="#eaf2fc" stroke="#1772d0"/><text x="147.0" y="23" text-anchor="middle" font-size="9.5" font-weight="700" fill="#111">Brain: ReAct LLM</text><text x="147.0" y="34" text-anchor="middle" font-size="8.5" fill="#555">Gemini / Qwen, 5 tools</text>
+<rect x="8" y="70" width="92" height="30" rx="3" fill="#fff" stroke="#888"/><text x="54.0" y="83" text-anchor="middle" font-size="9.5" font-weight="700" fill="#111">Eyes: SmolVLM</text><text x="54.0" y="94" text-anchor="middle" font-size="8.5" fill="#555">verify, catch errors</text><rect x="120" y="70" width="92" height="30" rx="3" fill="#eaf2fc" stroke="#1772d0"/><text x="166.0" y="83" text-anchor="middle" font-size="9.5" font-weight="700" fill="#111">Hands: SmolVLA</text><text x="166.0" y="94" text-anchor="middle" font-size="8.5" fill="#555">450M policy</text>
+<rect x="120" y="114" width="92" height="30" rx="3" fill="#fff" stroke="#888"/><text x="166.0" y="127" text-anchor="middle" font-size="9.5" font-weight="700" fill="#111">2 × SO-101 arms</text><text x="166.0" y="138" text-anchor="middle" font-size="8.5" fill="#555">bimanual</text>
+<g stroke="#666" fill="none" marker-end="url(#ah)"><path d="M66 25 H80"/><path d="M120 40 L60 68"/><path d="M166 40 V68"/><path d="M166 100 V112"/><path d="M118 129 H54 V102"/></g>
+<text x="58" y="142" font-size="8.5" fill="#555">closed loop</text></svg>
+  <div>
+    <span class="t">ARIA: Voice-Controlled Agentic Bimanual Manipulation</span>
+    <p class="au"><b>Saleh Alsharideh</b></p>
+    <p class="ve">Tuwaiq Academy, 2026 · research proposal</p>
+    <p class="lk"><a href="https://huggingface.co/datasets/Sa74ll/bimanual_pick_and_place_vr">VR teleoperation dataset</a><span>/</span><a href="https://huggingface.co/Sa74ll/smolvla_bimanual_pick_place_v2">SmolVLA policy</a></p>
+    <p class="ds">A closed-loop system that takes a spoken command, plans, acts with two SO-101 arms and recovers from failed attempts. A ReAct LLM agent (Gemini or Qwen, 5 tools) plans, SmolVLM checks the scene, and a fine-tuned SmolVLA (450M) drives the arms. Demonstrations were collected with a custom WebXR bridge on a Meta Quest 3S and trained with LeRobot.</p>
+  </div>
+</div>
+
+<div id="smolvla" class="paper">
+  <img class="thumb" src="smolvla.jpg" alt="SO-101 camera views before and after lighting augmentation" loading="lazy">
+  <div>
+    <a class="t" href="https://github.com/Sa74ll/smolvla-so100-finetune">SmolVLA Fine-Tuning for Lighting Robustness</a>
+    <p class="au"><b>Saleh Alsharideh</b></p>
+    <p class="ve">Personal project, 2025</p>
+    <p class="lk"><a href="https://github.com/Sa74ll/smolvla-so100-finetune">code</a><span>/</span><a href="https://huggingface.co/Sa74ll/smolvla_so101_pickandplace">model</a></p>
+    <p class="ds">Fine-tuned the SmolVLA vision-language-action model for pick-and-place on the SO-101 arm with LeRobot and lighting domain randomisation. It reached 84% per-joint accuracy on unseen darker, higher-contrast scenes without retraining. A position-aware stratified data split raised per-joint success from 60.9% to 87.7%.</p>
+  </div>
+</div>
+
+<h2 id="exp">Experience</h2>
+<ul class="exp">
+  <li><span class="w">May 2026 to now</span><div><b>ELM Company</b>, Data Scientist (AI/ML), Applied Research, Computer Vision, Riyadh<p>Arabic OCR and document understanding. Lead on Nuha OCR from data to model to service.</p></div></li>
+  <li><span class="w">Part-time, to Jul 2026</span><div><b>Tuwaiq Academy</b>, Research Assistant<p>Arabic tool-calling paper and the ARIA bimanual robot system.</p></div></li>
+  <li><span class="w">Jul 2024 to Oct 2025</span><div><b>Siemens UK</b>, Industrial placement and sponsored final-year project<p>Edge-to-cloud IIoT predictive maintenance across multiple UK labs (Raspberry Pi, OPC UA, Node-RED, Insights Hub), under 2 s latency, with real-time anomaly detection that reduced unplanned downtime by 36%.</p></div></li>
+  <li><span class="w">Summer 2024</span><div><b>KACST</b>, Robotics Engineering Intern<p>Tuned the ROS navigation stack on the RB-Kairos mobile manipulator, cutting task time by 30%, and built Gazebo simulations with a UR5e arm that cut physical test cycles by 20%.</p></div></li>
+</ul>
+
+<h2>Awards</h2>
+<ul class="plain">
+  <li><b>3rd place</b>, CoRL 2026 RoboEval Diagnostic Bimanual Challenge, solo entry, 2026</li>
+  <li><b>2nd place</b>, Siemens Connected Curriculum Competition, UK, 40+ entries, 2025</li>
+  <li><b>3rd place</b>, HEAR Hackathon, autonomous fire-rescue drone, 2023</li>
+</ul>
+
+<h2>Education</h2>
+<p><b>University of Sheffield</b>, BEng Mechatronic and Robotic Engineering, GPA 3.6 / 4.0, 2024</p>
+
+<h2 id="skills">Skills</h2>
+<p class="lead">Each line links to the work where I used it.</p>
+<ul class="exp sk">
+<li><div class="w">Vision-language and documents</div><div>Qwen2.5-VL, SmolVLM, Arabic and English layout parsing and reading order, synthetic document and handwriting generation, OCR benchmarking and evaluation design.<div class="small">Used in: <a href="#nuha">Nuha OCR</a> <span>/</span> <a href="#aria">ARIA</a></div></div></li>
+<li><div class="w">Training and RL post-training</div><div>PyTorch, Transformers, vLLM, verl, full-parameter fine-tuning, LoRA, GRPO, PPO, DAPO, an RL trainer written from scratch.<div class="small">Used in: <a href="#nuha">Nuha OCR</a> <span>/</span> <a href="#paper">Arabic tool calling</a> <span>/</span> <a href="#corl">CoRL</a></div></div></li>
+<li><div class="w">Data-centric work</div><div>Dataset auditing, schema repair, leakage checks, stratified splits, domain randomisation.<div class="small">Used in: <a href="#paper">Arabic tool calling</a> <span>/</span> <a href="#smolvla">SmolVLA</a> <span>/</span> <a href="#nuha">Nuha OCR</a></div></div></li>
+<li><div class="w">Agents and LLMs</div><div>ReAct agents, structured tool calling, LangGraph, RAG with Qdrant.<div class="small">Used in: <a href="#aria">ARIA</a> <span>/</span> <a href="#paper">Arabic tool calling</a></div></div></li>
+<li><div class="w">Robot learning</div><div>LeRobot, ACT, SmolVLA, imitation learning from VR teleoperation, RL fine-tuning in simulation, MuJoCo.<div class="small">Used in: <a href="#corl">CoRL</a> <span>/</span> <a href="#aria">ARIA</a> <span>/</span> <a href="#smolvla">SmolVLA</a></div></div></li>
+<li><div class="w">Robotics and control</div><div>ROS2 (Nav2, SLAM), Gazebo, Isaac Sim and Isaac Lab, URDF, RGB-D pose estimation, state machines, kinematics.<div class="small">Used in: <a href="#corl">CoRL</a> <span>/</span> <a href="#exp">KACST</a></div></div></li>
+<li><div class="w">Serving and engineering</div><div>Python, SQL, Git, FastAPI, Docker, GitLab CI, Next.js, multi-GPU training.<div class="small">Used in: <a href="#nuha">Nuha OCR</a></div></div></li>
+<li><div class="w">Languages</div><div>Arabic (native) and English.</div></li>
+</ul>
+
+<footer>Layout inspired by <a href="https://jonbarron.info/">Jon Barron's website</a>.</footer>
+</main>
+
+<script>
+{
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){for(const v of document.querySelectorAll('video')){v.removeAttribute('autoplay');v.pause()}}
+}
+</script>
+</body>
+</html>
